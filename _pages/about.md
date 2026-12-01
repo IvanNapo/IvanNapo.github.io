@@ -7,11 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-
-<div style="background-color: #eff6fc; border-left: 4px solid #245985; padding: 15px 20px; margin: 20px 0; border-radius: 4px;">
+<div style="background-color: #eff6fc; border-left: 3px solid #245985; padding: 8px 12px; margin: 12px 0; border-radius: 4px; font-size: 0.85em; line-height: 1.4;">
   <strong style="color: #245985;">📍 CURRENTLY IN PARIS</strong>
-  <p style="margin: 8px 0 0 0;">
-    I am currently an intern at the <strong>OECD</strong>, within the Directorate for Employment, Labour and Social Affairs (ELS), contributing to research on labour market dynamics and online job postings. If you're around Paris, let's grab a coffee!
+  <p style="margin: 4px 0 0 0;">
+    I am currently an intern at the <strong>OECD</strong>, within the Directorate for Employment, Labour and Social Affairs (ELS). If you're around Paris, feel free to reach out!
   </p>
 </div>
 
