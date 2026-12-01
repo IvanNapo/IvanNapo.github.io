@@ -28,12 +28,13 @@ author_profile: true
 
 - **Zambia Evidence Lab (ZEL) PhD Visiting Fellowship; IGC, LSE; Lusaka, Zambia**
   
-  *The Zambia Evidence Lab (ZEL) is a ground-breaking, government-led project spearheaded by the Government of Zambia’s Ministry of Finance and National Planning (MoFNP) with support from the International Growth Centre (IGC), a global research centre based at the London School of Economics.*
+  *The Zambia Evidence Lab (ZEL) is a ground-breaking, government-led project spearheaded by the Government of Zambia’s Ministry of Finance and National Planning (MoFNP) with support from the International Growth Centre (IGC), a global research centre based at the London School of Economics.* Fellowship funding: 8,000 $
 - **Digital Humanism Jr. Visiting Fellowship; Institute for Human Sciences (IWM); Wien, Austria**
   
-   *The Digital Humanism Fellowship aims to shed light on the societal implications of digital technologies, within a program exploring the relationship between technology and humanity in the spirit of the Vienna Manifesto on Digital Humanism.*
+   *The Digital Humanism Fellowship aims to shed light on the societal implications of digital technologies, within a program exploring the relationship between technology and humanity in the spirit of the Vienna Manifesto on Digital Humanism.* Fellowship funding: 8,250 €
 - **PhD student Università Cattolica del Sacro Cuore; Milan, Italy**
-  *Teaching Activity: The Economics of Digital Transformation (AI, Human Capital and Growth in Developing Countries) (8h) –
-Graduate Course; Policy for Innovation (8h) – Graduate Course*
+
+  *Teaching Activity: The Economics of Digital Transformation (AI, Human Capital and Growth in Developing Countries) (8h) – Graduate Course;
+  Policy for Innovation (8h) – Graduate Course*. Annual fellowship funding: 15,540 €
 
    *Supervisor: Prof. Gabriele Pellegrino*
