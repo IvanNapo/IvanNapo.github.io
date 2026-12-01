@@ -8,6 +8,13 @@ redirect_from:
 ---
 
 
+<div style="background-color: #eff6fc; border-left: 4px solid #245985; padding: 15px 20px; margin: 20px 0; border-radius: 4px;">
+  <strong style="color: #245985;">📍 CURRENTLY IN PARIS</strong>
+  <p style="margin: 8px 0 0 0;">
+    I am currently an intern at the <strong>OECD</strong>, within the Directorate for Employment, Labour and Social Affairs (ELS), contributing to research on labour market dynamics and online job postings. If you're around Paris, let's grab a coffee!
+  </p>
+</div>
+
 Hello! I’m Ivan Napoli, a PhD candidate in *Economics of Innovation* at **Università Cattolica del Sacro Cuore** in Milan.
 
 My research explores the intersection between **artificial intelligence** and **social sustainability**, with a particular focus on how digital technologies shape educational and inclusion opportunities.
