@@ -6,7 +6,7 @@ author_profile: true
 
 ## Research in Progress
 
-- **ChatPhD: The Role of LLMs in Shaping the Research Practices and Productivity of Young Scholars**  
+- **What do doctoral researchers use large language models for? Evidence from PhD graduates in France**  
   Stefano Bianchini, Ivan Napoli, Pierre Pelletier, Gabriele Pellegrino
 - **Reconfiguration of Junior Research Positions in the GenAI Era: Evidence from EURAXESS Research Vacancies**  
   Ivan Napoli
