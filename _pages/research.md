@@ -8,7 +8,7 @@ author_profile: true
 
 - **ChatPhD: The Role of LLMs in Shaping the Research Practices and Productivity of Young Scholars**  
   Stefano Bianchini, Ivan Napoli, Pierre Pelletier, Gabriele Pellegrino
-- **Reconfiguration of Junior Research Positions in the GenAI Era: Evidence from EURAXESS Research Vacancies**                                                                 Ivan Napoli
+- **Reconfiguration of Junior Research Positions in the GenAI Era: Evidence from EURAXESS Research Vacancies**                                                                                                                                                                Ivan Napoli
 - **Mobile Money as a Source for Inclusive Finance: A Roadmap for AI and Data Interoperability in Zambia**  
   Ivan Napoli, fellowship Zambia Evidence Lab, IGC, LSE
 
