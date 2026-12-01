@@ -35,6 +35,5 @@ author_profile: true
 - **PhD student Università Cattolica del Sacro Cuore; Milan, Italy**
   *Teaching Activity: The Economics of Digital Transformation (AI, Human Capital and Growth in Developing Countries) (8h) –
 Graduate Course; Policy for Innovation (8h) – Graduate Course*
-   *39° Cycle PhD Program in Innovation Studies, Political Economy Department at Università Cattolica del Sacro Cuore.*
 
    *Supervisor: Prof. Gabriele Pellegrino*
