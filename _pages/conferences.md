@@ -5,6 +5,9 @@ author_profile: true
 ---
 
 ## Conferences (as presenting author)
+- 2026: *International Conference on AI and Industry Digital Transformation*, awarded with *Best Paper* prize presenting "Reconfiguration of Junior Research Positions
+in the GenAI Era: Evidence from EURAXESS Research Vacancies", Dalian University of Technology, China.
+- 2026: *AI and the Humanities*, invited speaker, IWM Vienna.
 - 2026: *REGIS discussant for Incubator Ideas Session*, presenting "How is generative AI reshaping demand for research 
 assistants and task-based research support positions?"
 - 2025: *IWM Fellows Conference - Digital Humanism*, IWM Vienna.
